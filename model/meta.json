@@ -1,0 +1,96 @@
+{
+  "chosen_model": "gradient_boosting",
+  "samples": {
+    "total": 12000,
+    "train": 8400,
+    "validation": 1800,
+    "test": 1800
+  },
+  "class_balance": {
+    "high": 4227,
+    "low": 4501,
+    "medium": 3272
+  },
+  "noise_sd": 0.6,
+  "models": {
+    "rules_only": {
+      "validation": {
+        "accuracy": 0.9188888888888889,
+        "macro_f1": 0.9132711606802163,
+        "recall": {
+          "low": 0.9437037037037037,
+          "medium": 0.8391038696537678,
+          "high": 0.9542586750788643
+        }
+      },
+      "test": {
+        "accuracy": 0.9327777777777778,
+        "macro_f1": 0.9278209286628892,
+        "recall": {
+          "low": 0.9555555555555556,
+          "medium": 0.8553971486761711,
+          "high": 0.9684542586750788
+        }
+      }
+    },
+    "logistic_regression": {
+      "validation": {
+        "accuracy": 0.8327777777777777,
+        "macro_f1": 0.8205306229825585,
+        "recall": {
+          "low": 0.8696296296296296,
+          "medium": 0.670061099796334,
+          "high": 0.919558359621451
+        },
+        "roc_auc_ovr": 0.9447964144084962
+      },
+      "test": {
+        "accuracy": 0.8422222222222222,
+        "macro_f1": 0.8293809812662981,
+        "recall": {
+          "low": 0.88,
+          "medium": 0.6761710794297352,
+          "high": 0.9305993690851735
+        },
+        "roc_auc_ovr": 0.9509559547813854
+      }
+    },
+    "gradient_boosting": {
+      "validation": {
+        "accuracy": 0.9011111111111111,
+        "macro_f1": 0.8935648718559152,
+        "recall": {
+          "low": 0.9392592592592592,
+          "medium": 0.7922606924643585,
+          "high": 0.944794952681388
+        },
+        "roc_auc_ovr": 0.9742415442831261
+      },
+      "test": {
+        "accuracy": 0.9183333333333333,
+        "macro_f1": 0.9121349310525795,
+        "recall": {
+          "low": 0.9525925925925925,
+          "medium": 0.8268839103869654,
+          "high": 0.9526813880126183
+        },
+        "roc_auc_ovr": 0.980152409279046
+      }
+    }
+  },
+  "cv_macro_f1": {
+    "mean": 0.8947763721751965,
+    "std": 0.0070014117613965594
+  },
+  "permutation_importance": {
+    "age": 0.04893841626927643,
+    "is_copd": 0.018268239482558034,
+    "resp_rate": 0.23356811914744427,
+    "spo2": 0.14400641044923052,
+    "heart_rate": 0.10835390990559782,
+    "cough": 0.07016257581428294,
+    "wheeze": 0.16736429222488727
+  },
+  "sklearn_version": "1.9.1",
+  "data": "synthetic, generated from a clinical points score plus noise (educational)"
+}
