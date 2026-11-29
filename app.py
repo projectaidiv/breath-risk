@@ -45,7 +45,8 @@ html, body, .stApp, .stMarkdown, button, label, p, h1, h2, h3, h4, input, textar
     { font-family: 'Cairo', 'Segoe UI', sans-serif; }
 #MainMenu, footer { visibility: hidden; }
 [class*="viewerBadge"], [data-testid="appCreatorAvatar"], [data-testid="appCreatorLink"] { display: none !important; }
-.block-container { padding-top: 1.4rem; max-width: 1150px; direction: __DIR__; text-align: __ALIGN__; }
+header[data-testid="stHeader"] { background: transparent; }
+.block-container { padding-top: 4.5rem; max-width: 1150px; direction: __DIR__; text-align: __ALIGN__; }
 [data-testid="stSidebar"] { direction: __DIR__; text-align: __ALIGN__; background: #E6EFED; }
 input[type=number], input[type=text] { direction: ltr; text-align: __ALIGN__; }
 .brand { display:flex; align-items:center; gap:.6rem; font-size:1.05rem; color:#0B7A75; margin:.4rem 0 1rem; }
